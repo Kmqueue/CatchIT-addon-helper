@@ -319,7 +319,7 @@ local function restoreSounds()
   if soundFilesMuted then muteSoundFiles(false) end
 end
 
---- Mutes music, ambience and pets and sets the volume of the effects, so the splash is easy to hear. With "Keep only
+--- Mutes music, ambience, dialog (NPC speech and yells) and pets and sets the volume of the effects, so the splash is easy to hear. With "Keep only
 --- fishing sounds" every sound file but the ones of the bobber is muted too.
 local function enhanceSounds()
   cancelSoundTimer()
@@ -334,6 +334,7 @@ local function enhanceSounds()
     Sound_EnableSoundWhenGameIsInBG = "1",
     Sound_EnableMusic = "0",
     Sound_EnableAmbience = "0",
+    Sound_EnableDialog = "0",
     Sound_EnablePetSounds = "0",
     Sound_SFXVolume = volume,
     Sound_MasterVolume = volume
